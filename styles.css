@@ -1,0 +1,504 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Bebas+Neue&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #050505;
+  color: #f5f0e6;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section {
+  padding: 90px 0;
+}
+
+/* =========================
+   PARTE CORLEONE
+========================= */
+
+.hero,
+.intro,
+.timeline {
+  background-color: #080808;
+  font-family: 'Cinzel', serif;
+}
+
+.hero {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(8, 8, 8, 0.98)),
+    url("https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at center, rgba(201, 162, 39, 0.16), transparent 35%),
+    linear-gradient(90deg, rgba(0,0,0,0.95), transparent, rgba(0,0,0,0.95));
+}
+
+.hero__overlay {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  padding: 40px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  backdrop-filter: blur(1px);
+}
+
+.hero__tag {
+  color: #c9a227;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+.hero__title {
+  font-size: 82px;
+  line-height: 1;
+  color: #f5f0e6;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+  text-shadow: 0 0 24px rgba(201, 162, 39, 0.45);
+}
+
+.hero__subtitle {
+  max-width: 760px;
+  font-size: 20px;
+  line-height: 1.7;
+  margin-bottom: 36px;
+  color: #ddd;
+}
+
+.countdown {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 34px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.countdown__item {
+  width: 110px;
+  padding: 20px 12px;
+  border: 1px solid #c9a227;
+  background-color: rgba(0, 0, 0, 0.65);
+  border-radius: 4px;
+  box-shadow: 0 0 20px rgba(201, 162, 39, 0.12);
+}
+
+.countdown__item span {
+  display: block;
+  font-size: 34px;
+  font-weight: bold;
+  color: #c9a227;
+}
+
+.countdown__item small {
+  color: #fff;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+
+.button {
+  display: inline-block;
+  background-color: #c9a227;
+  color: #080808;
+  padding: 16px 30px;
+  border-radius: 2px;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: bold;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background-color: #f3d36b;
+  transform: translateY(-3px);
+}
+
+.intro {
+  text-align: center;
+  background:
+    linear-gradient(rgba(8,8,8,0.94), rgba(8,8,8,0.94)),
+    url("https://images.unsplash.com/photo-1518895949257-7621c3c786d7?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+}
+
+.intro h2,
+.timeline h2 {
+  font-size: 42px;
+  margin-bottom: 24px;
+  color: #c9a227;
+  text-transform: uppercase;
+}
+
+.intro p {
+  max-width: 850px;
+  margin: 0 auto 16px;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #ddd;
+}
+
+.timeline {
+  background: linear-gradient(135deg, #080808 0%, #1a1305 100%);
+}
+
+.timeline__cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.card {
+  padding: 34px;
+  min-height: 340px;
+  border: 1px solid rgba(201, 162, 39, 0.45);
+  background-color: rgba(0,0,0,0.5);
+}
+
+.card--corleone {
+  background:
+    linear-gradient(rgba(0,0,0,0.78), rgba(0,0,0,0.88)),
+    url("https://images.unsplash.com/photo-1527529482837-4698179dc6ce?auto=format&fit=crop&w=1200&q=80");
+  background-size: cover;
+  background-position: center;
+}
+
+.card--montana {
+  border-color: rgba(255, 0, 80, 0.5);
+  background:
+    linear-gradient(rgba(30,0,10,0.72), rgba(0,0,0,0.88)),
+    url("https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=1200&q=80");
+  background-size: cover;
+  background-position: center;
+}
+
+.card__label {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: #c9a227;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+.card h3 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.card__time {
+  color: #f3d36b;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.card p {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #eee;
+}
+
+/* =========================
+   TRANSIÇÃO
+========================= */
+
+.transition {
+  min-height: 320px;
+  background:
+    linear-gradient(to bottom, #080808 0%, #160606 42%, #280008 100%);
+  display: flex;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.transition::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at center, rgba(255, 0, 80, 0.24), transparent 30%),
+    linear-gradient(90deg, transparent, rgba(201, 162, 39, 0.12), transparent);
+}
+
+.transition h2 {
+  position: relative;
+  z-index: 1;
+  font-family: 'Cinzel', serif;
+  font-size: 42px;
+  color: #fff;
+  text-transform: uppercase;
+  text-shadow:
+    0 0 12px #c9a227,
+    0 0 26px #ff0055;
+}
+
+/* =========================
+   PARTE SCARFACE
+========================= */
+
+.dresscode,
+.info,
+.rules,
+.final {
+  font-family: 'Bebas Neue', Arial, sans-serif;
+  background-color: #120008;
+}
+
+.dresscode {
+  background:
+    linear-gradient(rgba(18,0,8,0.88), rgba(18,0,8,0.96)),
+    url("https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+}
+
+.dresscode h2,
+.info h2,
+.rules h2,
+.final h2 {
+  font-size: 56px;
+  margin-bottom: 28px;
+  color: #ff0055;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow:
+    0 0 10px #ff0055,
+    0 0 25px rgba(255, 0, 85, 0.7);
+}
+
+.dresscode__grid,
+.info__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.dresscode__item,
+.info__item {
+  background-color: rgba(0, 0, 0, 0.72);
+  padding: 30px;
+  border-radius: 4px;
+  border: 1px solid rgba(255, 0, 85, 0.55);
+  box-shadow: 0 0 24px rgba(255, 0, 85, 0.18);
+}
+
+.dresscode__item h3,
+.info__item h3 {
+  color: #fff;
+  margin-bottom: 12px;
+  font-size: 34px;
+  text-shadow: 0 0 12px #ff0055;
+}
+
+.dresscode__item p,
+.info__item p {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+  color: #e4e4e4;
+}
+
+.info {
+  background: linear-gradient(135deg, #150008, #050505);
+}
+
+.info__grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.rules {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.82), rgba(18, 0, 8, 0.94)),
+    url("https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+}
+
+.rules__list {
+  list-style: none;
+  display: grid;
+  gap: 16px;
+}
+
+.rules__list li {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: rgba(255, 255, 255, 0.08);
+  padding: 18px 22px;
+  border-left: 4px solid #ff0055;
+  font-size: 18px;
+  box-shadow: 0 0 18px rgba(255, 0, 85, 0.14);
+}
+
+.final {
+  text-align: center;
+  background:
+    radial-gradient(circle at center, rgba(255,0,85,0.24), transparent 35%),
+    linear-gradient(135deg, #050505, #260006);
+}
+
+.final p {
+  max-width: 850px;
+  margin: 0 auto 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #ddd;
+}
+
+.button--secondary {
+  margin-top: 16px;
+  background-color: transparent;
+  color: #ff0055;
+  border: 1px solid #ff0055;
+  box-shadow: 0 0 18px rgba(255, 0, 85, 0.3);
+}
+
+.button--secondary:hover {
+  color: #fff;
+  background-color: #ff0055;
+}
+
+/* =========================
+   FOOTER SANGUE
+========================= */
+
+.footer {
+  position: relative;
+  padding: 90px 24px 32px;
+  text-align: center;
+  background-color: #050505;
+  color: #999;
+  overflow: hidden;
+}
+
+.footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 38px;
+  width: 100%;
+  background: #7a0018;
+  border-radius: 0 0 50% 50%;
+  box-shadow:
+    80px 18px 0 8px #7a0018,
+    210px 28px 0 12px #7a0018,
+    390px 16px 0 7px #7a0018,
+    560px 36px 0 14px #7a0018,
+    760px 20px 0 9px #7a0018,
+    930px 32px 0 13px #7a0018,
+    1120px 18px 0 8px #7a0018;
+}
+
+.footer p {
+  position: relative;
+  z-index: 1;
+}
+
+/* =========================
+   RESPONSIVO
+========================= */
+
+@media (max-width: 768px) {
+  .hero__title {
+    font-size: 46px;
+  }
+
+  .hero__subtitle {
+    font-size: 17px;
+  }
+
+  .section {
+    padding: 60px 0;
+  }
+
+  .intro h2,
+  .timeline h2,
+  .transition h2 {
+    font-size: 32px;
+  }
+
+  .dresscode h2,
+  .info h2,
+  .rules h2,
+  .final h2 {
+    font-size: 42px;
+  }
+
+  .timeline__cards,
+  .dresscode__grid,
+  .info__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .countdown__item {
+    width: 90px;
+  }
+
+  .countdown__item span {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero__title {
+    font-size: 36px;
+  }
+
+  .hero__tag {
+    font-size: 11px;
+  }
+
+  .countdown {
+    gap: 10px;
+  }
+
+  .countdown__item {
+    width: 75px;
+    padding: 14px 8px;
+  }
+
+  .countdown__item span {
+    font-size: 24px;
+  }
+
+  .button {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .card h3 {
+    font-size: 26px;
+  }
+}
